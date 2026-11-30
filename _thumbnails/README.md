@@ -9,3 +9,6 @@ Jekyll skips this folder (leading underscore), so none of it is published.
   bop.felk.cvut.cz) over the images of the original thumbnail
   (`assets/img/nguyen2024bop_thumb_v1.jpg`).
   Run `uv run _thumbnails/bop2024/make_thumb.py` from the repository root.
+- `boprefer/`: `hodan2026boprefer_thumb.jpg`, the BOP-Refer logo (as on
+  bop.felk.cvut.cz/refer) over 9 images of Fig. 1 of the BOP-Refer paper.
+  Run `uv run _thumbnails/boprefer/make_thumb.py` from the repository root.
