@@ -1,4 +1,8 @@
 main:
+  - date: 2026/11/30
+    text: <a href="https://mistral.ai/news/mistral-multimodal-embed/">Clipstral</a> released, an open-weight embedder of images, videos and multilingual text.
+  - date: 2026/11/25
+    text: <a href="https://bop.felk.cvut.cz/refer/">BOP-Refer</a> released, the first benchmark for monocular 3D and 2D object grounding.
   - date: 2026/09/08
     text: Organizing the <a href="http://cmp.felk.cvut.cz/sixd/workshop_2026">11th R6D Workshop</a> at <a href="https://eccv.ecva.net/Conferences/2026">ECCV 2026</a> in Malmö.
   - date: 2026/06/03

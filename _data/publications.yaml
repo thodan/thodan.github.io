@@ -1,5 +1,35 @@
 main:
 
+  - title: "Clipstral: Image, Video, and Multilingual Text Embedder"
+    authors: Umberto Tomasini, Federico Baldassarre, Rupert Menneer, Matthieu Futeral, Josselin Somerville Roberts, Matthieu André, Hugo Thimonier, Sean Cha, Kilian Tep, Emmanuel Gottlob, <u>Tomas Hodan</u>, Sagar Vaze
+    conference: Mistral AI technical report 2026
+    image: assets/img/tomasini2026clipstral_thumb.png
+    links:
+      - name: Paper
+        url: https://www.alphaxiv.org/pdf/2611.clipstral-mistral-multimodal-embed-1b
+      - name: Blog
+        url: https://mistral.ai/news/mistral-multimodal-embed/
+      - name: Model
+        url: https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B
+      - name: Code
+        url: https://github.com/mistralai/mistral-multimodal-embed
+      - name: Benchmark
+        url: https://huggingface.co/datasets/mistralai/vstar-classification
+
+  - title: "BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding"
+    authors: <u>Tomas Hodan</u>, Vineet Bhat, Martin Sundermeyer, Jonathan Tremblay, Yash Patel, Médéric Fourmy, Stephen Tyree, Junwen Huang, Varun Burde, Martin Cífka, Eric Brachmann, Vincent Lepetit, Stan Birchfield, Jiri Matas, Carsten Rother
+    conference: arXiv 2026
+    image: assets/img/hodan2026boprefer_thumb.jpg
+    links:
+      - name: Paper
+        url: https://arxiv.org/pdf/2611.34862
+      - name: Web
+        url: https://bop.felk.cvut.cz/refer/
+      - name: Code
+        url: https://github.com/thodan/bop_refer_toolkit
+      - name: Data
+        url: https://huggingface.co/datasets/bop-benchmark/refer
+
   - title: "SHOW3D: Capturing Scenes of 3D Hands and Objects in the Wild"
     authors: Patrick Rim, Kevin Harris, Braden Copple, Shangchen Han, Xu Xie, Ivan Shugurov, Sizhe An, He Wen, Alex Wong, <u>Tomas Hodan</u>, Kun He
     conference: CVPR 2026, Denver
