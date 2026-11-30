@@ -1,9 +1,8 @@
 # /// script
 # dependencies = ["pillow"]
 # ///
-"""Makes assets/img/hodan2026boprefer_thumb.jpg: the BOP-Refer logo over 9
-images of Fig. 1 of the BOP-Refer paper (tiles/: val images with ground-truth
-3D boxes in green and Gemini 4 Carbon predictions in red).
+"""Makes assets/img/hodan2026boprefer_thumb.jpg: the BOP-Refer logo on light
+blue.
 
 logo_lockup_2x.png is the logo and name as in the header of
 bop.felk.cvut.cz/refer, rendered from logo_lockup.html (with the site's
@@ -21,11 +20,8 @@ from PIL import Image, ImageOps
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
-from logo_thumb import SITE_BLUE, grid_background, paste_centered  # noqa: E402
+from logo_thumb import LIGHT_BLUE, SITE_BLUE, SIZE, paste_centered  # noqa: E402
 
-TILES = ['04_hopev2_q00442', '01_hot3d_quest_q00609', '05_ycbv_q01398',
-         '07_lm_q01190', '03_handal_q00139', '10_ipd_q00926',
-         '09_itodd_q01014', '06_hb_q00362', '08_tless_q01334']
 LOGO_WIDTH = 840
 
 
@@ -43,8 +39,7 @@ def gap_center(mark):
 
 
 def main():
-    tiles = [Image.open(os.path.join(HERE, 'tiles', n + '_3d.jpg')) for n in TILES]
-    bg = grid_background(tiles)
+    bg = Image.new('RGB', SIZE, LIGHT_BLUE)
 
     # Black on white -> the darkness as alpha; the icon in the site's blue, the name black.
     mark = ImageOps.invert(Image.open(os.path.join(HERE, 'logo_lockup_2x.png')).convert('L'))
